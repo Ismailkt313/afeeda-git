@@ -9,6 +9,7 @@ app.get('/', (req, res) => {
 app.get('/about', (req, res) => {
   res.send('This is a simple Express app for GitHub practice.')
 })
+let ad = 'afeedfa'
 
 const PORT = 3000
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`))
